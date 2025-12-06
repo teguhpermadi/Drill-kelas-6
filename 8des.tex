@@ -1,0 +1,392 @@
+\documentclass[12pt, a4paper]{article}
+
+% --- PAKET WAJIB ---
+\usepackage[top=2cm, bottom=2cm, left=2cm, right=2cm]{geometry}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\usepackage{framed}     % Untuk kotak stimulus
+\usepackage{enumitem}   % Untuk kustomisasi list
+\usepackage{amssymb}    % Untuk simbol kotak ceklist
+\usepackage{titlesec}   % Untuk memformat judul
+\usepackage{xcolor}     % Untuk warna (opsional)
+\usepackage{parskip}    % Jarak antar paragraf
+\usepackage{tikz}       % Untuk menggambar lingkaran
+
+% --- KONFIGURASI BAHASA & FONT ---
+\setmainlanguage{indonesian}
+\setotherlanguage{arabic}
+
+% Font Utama (Latin) - Bisa diganti Times New Roman jika ada
+\setmainfont{Times New Roman} 
+
+% Font Arab
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.4]{Amiri}
+
+% Font Aksara Jawa
+% PENTING: Pastikan file font terinstall atau berada di folder project
+% Jika di Windows/Overleaf standar, bisa mencoba "Javanese Text" atau "Noto Sans Javanese"
+\newfontfamily\aksarajawa{Javanese.ttf}[Script=Javanese, Scale=2.5, WordSpace=1.2]
+
+% --- DEFINISI KUSTOM ---
+\newcommand{\checkbox}{$\square$\hspace{2mm}}
+\definecolor{shadecolor}{gray}{0.95}
+
+% Judul Section
+\titleformat{\section}
+  {\normalfont\Large\bfseries}{\thesection}{1em}{}
+
+% Header Dokumen
+\title{\textbf{LATIHAN SOAL HARIAN \& DRILLING}}
+\author{Kelas 6 - Kurikulum Merdeka}
+\date{Senin, 8 Desember 2025}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+
+\begin{center}
+    \textit{Author: Teguh Permadi | Target: Matematika, Bahasa Indonesia, Al-Qur'an Hadis}
+\end{center}
+
+\hrule
+\vspace{10pt}
+
+% ==========================================================================
+% BAGIAN 1: MATEMATIKA
+% ==========================================================================
+\section*{MATA PELAJARAN 1: MATEMATIKA}
+\textbf{Topik:} Unsur-Unsur Lingkaran
+
+\begin{framed}
+\textbf{Stimulus 1: Taman Kota Berbentuk Lingkaran}
+
+Pemerintah kota membangun sebuah taman baru berbentuk lingkaran sempurna. Di tengah-tengah taman terdapat sebuah air mancur besar. Dari air mancur tersebut, dibuat jalan setapak lurus menuju tepi taman di arah utara, selatan, timur, dan barat. 
+
+Selain itu, ada area rumput hijau yang dibatasi oleh dua jalan setapak dan garis lengkung tepi taman. Ada juga jembatan lurus yang menghubungkan dua titik di tepi taman tetapi tidak melewati air mancur.
+\end{framed}
+
+\begin{enumerate}
+    % Soal 1: Pilihan Ganda
+    \item Berdasarkan ilustrasi di atas, "air mancur" dan "jalan setapak dari air mancur ke tepi taman" secara berturut-turut mewakili unsur lingkaran ....
+    \begin{enumerate}
+        \item Diameter dan Tali Busur
+        \item Titik Pusat dan Jari-jari
+        \item Titik Pusat dan Diameter
+        \item Juring dan Busur
+    \end{enumerate}
+
+    % Soal 2: Pilihan Ganda Kompleks
+    \item \textbf{(Pilihan Ganda Kompleks)} Perhatikan pernyataan mengenai area di taman tersebut. Berilah tanda centang (\checkmark) pada \textbf{dua} pernyataan yang BENAR!
+    \begin{itemize}[label=\checkbox]
+        \item Area rumput hijau yang dibatasi oleh dua jalan setapak (jari-jari) dan tepian taman (busur) disebut \textbf{Juring}.
+        \item Jembatan lurus yang menghubungkan dua titik tepi taman tanpa melewati pusat disebut \textbf{Diameter}.
+        \item Garis lengkung di tepian taman yang membatasi area rumput disebut \textbf{Busur}.
+        \item Area yang dibatasi oleh jembatan lurus (tali busur) dan tepian taman disebut \textbf{Juring}.
+    \end{itemize}
+
+    % Soal 3: Benar/Salah
+    \item \textbf{(Benar/Salah)} Tentukan nilai kebenaran dari pernyataan berikut berdasarkan logika geometri lingkaran!
+    
+    \begin{tabular}{|p{0.7\textwidth}|c|c|}
+        \hline
+        \textbf{Pernyataan} & \textbf{Benar} & \textbf{Salah} \\
+        \hline
+        Jika kita berjalan lurus dari ujung utara taman ke ujung selatan taman melewati air mancur, maka jarak yang kita tempuh disebut diameter. & & \\
+        \hline
+        Panjang jari-jari taman adalah dua kali panjang diameternya. & & \\
+        \hline
+    \end{tabular}
+\end{enumerate}
+
+\vspace{10pt}
+
+% ==========================================================================
+% BAGIAN 2: BAHASA INDONESIA
+% ==========================================================================
+\section*{MATA PELAJARAN 2: BAHASA INDONESIA}
+\textbf{Topik:} Merumuskan Simpulan Teks Laporan/Eksplanasi
+
+\begin{framed}
+\textbf{Stimulus 2: Tanaman Hidroponik di Sekolahku}
+
+Siswa kelas 6 SD Merdeka melakukan pengamatan terhadap pertumbuhan tanaman selada dengan metode hidroponik. Metode ini tidak menggunakan tanah, melainkan air yang dicampur nutrisi khusus. Selama 30 hari pengamatan, terlihat bahwa selada yang mendapatkan sinar matahari cukup dan nutrisi AB Mix yang teratur tumbuh lebih cepat. Daunnya berwarna hijau cerah dan lebar.
+
+Sebaliknya, beberapa tanaman yang diletakkan di sudut yang kurang cahaya tampak kerdil dan daunnya kekuningan meskipun diberi nutrisi yang sama. Selain itu, kebersihan pipa air juga sangat berpengaruh. Pipa yang berlumut membuat aliran nutrisi terhambat, menyebabkan akar tanaman membusuk.
+\end{framed}
+
+\begin{enumerate}[resume]
+    % Soal 4
+    \item Berdasarkan teks pengamatan di atas, simpulan yang paling tepat mengenai faktor keberhasilan tanaman hidroponik adalah ....
+    \begin{enumerate}
+        \item Tanaman hidroponik hanya membutuhkan air yang banyak dan tidak memerlukan tanah sama sekali agar bisa tumbuh subur.
+        \item Pertumbuhan tanaman hidroponik sangat bergantung pada ketersediaan tanah yang subur dan pupuk kandang.
+        \item Cahaya matahari, keteraturan nutrisi, dan kebersihan media tanam adalah faktor kunci pertumbuhan optimal tanaman hidroponik.
+        \item Tanaman selada yang ditanam dengan metode hidroponik pasti akan tumbuh kerdil jika tidak menggunakan pipa baru.
+    \end{enumerate}
+
+    % Soal 5
+    \item \textbf{(Pilihan Ganda Kompleks)} Fakta apa saja yang mendukung simpulan bahwa "cahaya matahari penting bagi tanaman hidroponik"? (Pilih 2)
+    \begin{itemize}[label=\checkbox]
+        \item Tanaman di tempat kurang cahaya tumbuh kerdil.
+        \item Tanaman dengan cahaya cukup memiliki daun hijau cerah.
+        \item Pipa yang berlumut menghambat aliran nutrisi.
+        \item Tanaman hidroponik tidak menggunakan tanah.
+    \end{itemize}
+
+    % Soal 6
+    \item \textbf{(Benar/Salah)} Analisis pernyataan berikut: "Pemberian nutrisi saja sudah cukup untuk membuat tanaman subur tanpa perlu memperhatikan kebersihan pipa."
+    \begin{itemize}[label=$\circ$]
+        \item Benar
+        \item Salah
+    \end{itemize}
+
+    % Soal 7
+    \item Mengapa penulis menyimpulkan bahwa kebersihan pipa berpengaruh vital?
+    \begin{enumerate}
+        \item Karena pipa yang kotor membuat air menjadi jernih.
+        \item Karena lumut pada pipa menghambat nutrisi sehingga akar membusuk.
+        \item Karena pipa bersih harganya lebih mahal daripada pipa berlumut.
+        \item Karena tanaman selada lebih suka tumbuh di tempat yang lembap dan berlumut.
+    \end{enumerate}
+
+    % Soal 8
+    \item Ide pokok paragraf kedua teks tersebut adalah ....
+    \begin{enumerate}
+        \item Cara membuat nutrisi AB Mix.
+        \item Keuntungan menanam selada.
+        \item Faktor penghambat pertumbuhan tanaman.
+        \item Warna daun selada yang sehat.
+    \end{enumerate}
+\end{enumerate}
+
+\vspace{10pt}
+
+% ==========================================================================
+% BAGIAN 3: AL-QUR'AN HADIS
+% ==========================================================================
+\section*{MATA PELAJARAN 3: AL-QUR'AN HADIS}
+\textbf{Topik:} Menganalisis Isi Kandungan QS. Ad-Duha
+
+\begin{framed}
+\textbf{Stimulus 3: Potongan Ayat dan Kisah}
+
+Perhatikan QS. Ad-Duha ayat 9-11 berikut:
+
+\begin{center}
+    \textarabic{فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ} (9) \\
+    \textarabic{وَأَمَّا ٱلسَّآئِلَ فَلَا تَنْهَرْ} (10) \\
+    \textarabic{وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ} (11)
+\end{center}
+
+\textbf{Kisah:}
+Rani adalah anak orang kaya. Suatu hari, ada seorang pengemis tua yang meminta sedikit makanan di depan pagar rumahnya. Rani merasa terganggu dan membentak pengemis itu, "Pergi sana! Jangan kotori pagar rumahku!" Padahal, Rani baru saja mendapatkan hadiah sepeda baru dari ayahnya, tetapi ia masih merasa kurang dan jarang bersyukur.
+\end{framed}
+
+\begin{enumerate}[resume]
+    % Soal 9
+    \item Sikap Rani kepada pengemis dalam kisah di atas melanggar larangan Allah yang terdapat dalam Surah Ad-Duha ayat ke- ....
+    \begin{enumerate}
+        \item 6 \textarabic{(أَلَمْ يَجِدْكَ يَتِيمًا فَـَٔاوَىٰ)}
+        \item 9 \textarabic{(فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ)}
+        \item 10 \textarabic{(وَأَمَّا ٱلسَّآئِلَ فَلَا تَنْهَرْ)}
+        \item 11 \textarabic{(وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ)}
+    \end{enumerate}
+
+    % Soal 10
+    \item \textbf{(Pilihan Ganda Kompleks)} Berdasarkan kandungan QS. Ad-Duha, perilaku manakah yang seharusnya dilakukan Rani? (Pilih 2)
+    \begin{itemize}[label=\checkbox]
+        \item Memberikan makanan dengan sopan jika ada yang meminta.
+        \item Menghardik anak yatim agar mereka mandiri.
+        \item Menceritakan/menyebut nikmat Allah sebagai wujud syukur (\textit{Tahadduts bin Ni'mah}).
+        \item Menyembunyikan harta kekayaan agar tidak diminta orang lain.
+    \end{itemize}
+
+    % Soal 11
+    \item \textbf{(Benar/Salah)} Surah ini turun untuk menghibur Nabi Muhammad SAW yang sedih karena wahyu sempat terputus, sehingga kaum kafir mengejek bahwa Tuhan telah meninggalkan Nabi.
+    \begin{itemize}[label=$\circ$]
+        \item Benar
+        \item Salah
+    \end{itemize}
+
+    % Soal 12
+    \item Kata \textarabic{فَحَدِّثْ} pada ayat ke-11 mengandung arti perintah untuk ....
+    \begin{enumerate}
+        \item Menyembunyikan
+        \item Menyebutkan/Mensyukuri
+        \item Menghitung-hitung
+        \item Melupakan
+    \end{enumerate}
+
+    % Soal 13
+    \item Inti sari dari QS. Ad-Duha mengajarkan kita untuk memiliki sikap ....
+    \begin{enumerate}
+        \item Pesimis dan kikir
+        \item Sombong dan pemarah
+        \item Optimis, peduli sosial, dan pandai bersyukur
+        \item Rendah diri dan penakut
+    \end{enumerate}
+\end{enumerate}
+
+\newpage
+
+% ==========================================================================
+% RANGKUMAN MATERI
+% ==========================================================================
+\section*{RANGKUMAN MATERI ESENSIAL (CHEAT SHEET)}
+\textit{Baca rangkuman ini untuk mengingat kembali materi hari ini!}
+
+\begin{framed}
+\subsection*{1. MATEMATIKA: Mengenal "Wajah" Lingkaran}
+Lingkaran bukan hanya garis bulat, tapi memiliki bagian-bagian tubuh (unsur) yang punya nama khusus:
+
+\begin{center}
+\begin{tikzpicture}[scale=2]
+    % --- DEFINISI WARNA ---
+    \definecolor{warnajuring}{RGB}{255, 200, 200}   % Merah muda
+    \definecolor{warnatembereng}{RGB}{200, 240, 255} % Biru muda
+
+    % --- 1. MENGGAMBAR DAERAH (ARSIRAN) ---
+    % Juring (AOB) - Sudut 45 sampai 135 derajat
+    \fill[warnajuring] (0,0) -- (45:1.5) arc (45:135:1.5) -- cycle;
+    
+    % Tembereng (CD) - Bawah
+    \fill[warnatembereng] (240:1.5) arc (240:300:1.5) -- cycle;
+
+    % --- 2. GARIS UTAMA ---
+    % Lingkaran Luar
+    \draw[thick] (0,0) circle (1.5cm);
+    
+    % Diameter (Garis lurus dari 180 ke 0 derajat)
+    \draw[thick, blue] (-1.5,0) -- (1.5,0);
+    
+    % Jari-jari tambahan untuk batas Juring
+    \draw[thick] (0,0) -- (45:1.5);
+    \draw[thick] (0,0) -- (135:1.5);
+    
+    % Tali Busur (Garis lurus CD pada Tembereng)
+    \draw[thick, red] (240:1.5) -- (300:1.5);
+
+    % --- 3. LABEL DAN KETERANGAN ---
+    % Titik Pusat
+    \filldraw[black] (0,0) circle (2pt);
+    \node[below left, font=\footnotesize] at (0,0) {Pusat ($P$)};
+
+    % Label Jari-jari (r)
+    \node[above, blue, font=\footnotesize] at (0.75,0) {$r$};
+    
+    % Label Diameter (d)
+    \node[below, blue, font=\footnotesize] at (0.75,0) {Diameter ($d$)};
+
+    % Label Juring
+    \node[font=\bfseries\footnotesize, align=center] at (90:0.8) {JURING};
+
+    % Label Tembereng
+    \node[font=\bfseries\footnotesize] at (270:1.25) {TEMBERENG};
+
+    % Label Tali Busur (dengan panah penunjuk)
+    \draw[<-, thick] (250:1.3) -- (230:1.8) node[left, font=\footnotesize] {Tali Busur};
+    
+    % Label Busur (Garis Lengkung)
+    \draw[<-, thick] (310:1.5) -- (310:1.8) node[right, font=\footnotesize] {Busur};
+
+\end{tikzpicture}
+\end{center}
+
+\begin{itemize}
+    \item \textbf{Titik Pusat ($P$):} Titik yang berada tepat di tengah-tengah lingkaran.
+    \item \textbf{Jari-jari ($r$):} Garis lurus yang menghubungkan \textbf{Titik Pusat} ke \textbf{Tepi Lingkaran}.
+    \item \textbf{Diameter ($d$):} Garis lurus dari tepi ke tepi yang \textbf{wajib melewati Titik Pusat}.
+    \begin{itemize}
+        \item \textit{Rumus:} $d = 2 \times r$ atau $r = \frac{1}{2} \times d$.
+    \end{itemize}
+    \item \textbf{Busur:} Garis \textbf{lengkung} yang merupakan bagian dari keliling lingkaran.
+    \item \textbf{Tali Busur:} Garis \textbf{lurus} yang menghubungkan dua titik pada tepi lingkaran (tidak harus lewat pusat).
+    \item \textbf{Juring:} Daerah "potongan pizza" yang dibatasi oleh \textbf{dua jari-jari} dan \textbf{satu busur}.
+    \item \textbf{Tembereng:} Daerah yang dibatasi oleh \textbf{tali busur} dan \textbf{busur}.
+\end{itemize}
+
+\hrulefill
+
+\subsection*{2. BAHASA INDONESIA: Jurus Menyimpulkan Teks}
+Simpulan harus mewakili **keseluruhan isi teks**.
+\textbf{Langkah Mudah:}
+\begin{enumerate}
+    \item Baca seluruh teks, jangan hanya judul.
+    \item Temukan ide pokok tiap paragraf.
+    \item Cari hubungan **Sebab-Akibat**.
+    \item Gabungkan menjadi satu kalimat ringkas dengan bahasamu sendiri.
+\end{enumerate}
+
+\hrulefill
+
+\subsection*{3. AL-QUR'AN HADIS: Kandungan QS. Ad-Duha}
+Surah penghibur Nabi Muhammad SAW saat wahyu terputus (\textit{Fatratul Wahyi}).
+
+\textbf{Poin Penting Ayat 9-11:}
+\begin{itemize}
+    \item \textbf{Ayat 9:} Jangan menghardik anak yatim (\textit{Fala taqhar}).
+    \item \textbf{Ayat 10:} Jangan membentak pengemis/penanya (\textit{Fala tanhar}).
+    \item \textbf{Ayat 11:} Syukuri dan sebutkan nikmat Allah (\textit{Fahaddits}).
+\end{itemize}
+\end{framed}
+
+\newpage
+
+% ==========================================================================
+% KUNCI JAWABAN
+% ==========================================================================
+\section*{KUNCI JAWABAN \& PEMBAHASAN}
+
+\subsection*{A. Matematika}
+\begin{enumerate}
+    \item \textbf{Jawaban: B} \\
+    Air mancur di tengah = Titik Pusat. Jalan setapak dari tengah ke tepi = Jari-jari.
+    
+    \item \textbf{Jawaban: Opsi 1 dan 3} \\
+    - \textbf{Benar:} Juring dibatasi 2 jari-jari dan busur. \\
+    - \textbf{Benar:} Busur adalah garis lengkung tepian taman. \\
+    - \textit{Salah:} Tali busur yang tidak lewat pusat bukan diameter. Area tali busur + busur = Tembereng.
+    
+    \item \textbf{Jawaban: Benar, Salah} \\
+    - \textbf{Benar:} Garis tepi ke tepi lewat pusat = Diameter. \\
+    - \textbf{Salah:} Jari-jari adalah setengah diameter ($r = \frac{1}{2}d$), bukan dua kalinya.
+\end{enumerate}
+
+\subsection*{B. Bahasa Indonesia}
+\begin{enumerate}[resume]
+    \item \textbf{Jawaban: C} \\
+    Simpulan mencakup semua faktor yang dibahas: Cahaya (positif/negatif), Nutrisi, dan Kebersihan Pipa.
+    
+    \item \textbf{Jawaban: Opsi 1 dan 2} \\
+    Fakta di teks: Kurang cahaya = kerdil; Cukup cahaya = hijau cerah.
+    
+    \item \textbf{Jawaban: Salah} \\
+    Teks menyebutkan pipa kotor membuat akar busuk meskipun diberi nutrisi.
+    
+    \item \textbf{Jawaban: B} \\
+    Analisis sebab-akibat: Pipa berlumut $\rightarrow$ aliran terhambat $\rightarrow$ akar busuk.
+    
+    \item \textbf{Jawaban: C} \\
+    Paragraf 2 membahas hal-hal yang menyebabkan tanaman gagal (kurang cahaya, pipa kotor).
+\end{enumerate}
+
+\subsection*{C. Al-Qur'an Hadis}
+\begin{enumerate}[resume]
+    \item \textbf{Jawaban: C} \\
+    Ayat 10 (\textit{Fala tanhar}) melarang membentak peminta-minta.
+    
+    \item \textbf{Jawaban: Opsi 1 dan 3} \\
+    Perilaku sesuai: Memberi dengan sopan dan bersyukur (\textit{Tahadduts bin Ni'mah}).
+    
+    \item \textbf{Jawaban: Benar} \\
+    Asbabun nuzul berkaitan dengan kekosongan wahyu dan ejekan kaum kafir.
+    
+    \item \textbf{Jawaban: B} \\
+    \textarabic{فَحَدِّثْ} artinya bicarakanlah/sebutkanlah (sebagai tanda syukur).
+    
+    \item \textbf{Jawaban: C} \\
+    Gabungan dari: Optimis (ayat awal), Peduli (ayat 9-10), Syukur (ayat 11).
+\end{enumerate}
+
+\end{document}

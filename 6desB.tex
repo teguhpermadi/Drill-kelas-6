@@ -1,0 +1,663 @@
+\documentclass[12pt, a4paper]{article}
+
+%--- PAKET UTAMA ---
+\usepackage{geometry}
+\geometry{
+    a4paper,
+    total={170mm,257mm},
+    left=20mm,
+    top=20mm,
+    bottom=20mm,
+    right=20mm
+}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\usepackage{framed}     % Untuk kotak stimulus
+\usepackage{enumitem}   % Untuk kustomisasi list/nomor
+\usepackage{amsmath}    % Untuk simbol matematika
+\usepackage{amssymb}    % Untuk simbol checkbox
+\usepackage{titlesec}   % Untuk mempercantik judul
+\usepackage{fancyhdr}   % Untuk header/footer
+
+%--- KONFIGURASI BAHASA & FONT ---
+% Pastikan Anda men-compile menggunakan XeLaTeX
+% Di Overleaf, atur 'Compiler' ke 'XeLaTeX' di Menu (kiri atas)
+
+\setmainlanguage{indonesian}
+\setotherlanguage{arabic}
+
+% Font Utama (Latin) - Menggunakan font standar LaTeX
+\setmainfont{Linux Libertine O} 
+
+% Font Arab (Opsional, jika ada soal PAI/Quran Hadis)
+% Gunakan font 'Amiri' yang tersedia di Overleaf
+\newfontfamily\arabicfont[Script=Arabic, Scale=1.4]{Amiri}
+
+% Font Aksara Jawa (Opsional, jika ada soal B. Jawa)
+% Di Overleaf, Anda mungkin perlu mengunggah file .ttf jika 'Noto Sans Javanese' tidak terdeteksi
+% Jika error, bisa dikomentari dulu baris di bawah ini
+\newfontfamily\aksarajawa[Script=Javanese, Scale=2.0]{Noto Sans Javanese} 
+
+%--- DEFINISI LIST BARU ---
+% Checkbox untuk Pilihan Ganda Kompleks
+\newlist{checkboxlist}{itemize}{2}
+\setlist[checkboxlist]{label=$\square$}
+
+% Pilihan Ganda A, B, C, D
+\newlist{pilihan}{enumerate}{1}
+\setlist[pilihan]{label=\Alph*.}
+
+%--- HEADER & FOOTER ---
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\footnotesize \textbf{Drill Soal Kelas 6 SD}}
+\lhead{\footnotesize \textbf{Minggu, 7 Desember 2025}}
+\rfoot{\thepage}
+
+%--- JUDUL DOKUMEN ---
+\title{\textbf{LATIHAN SOAL HARIAN & DRILLING}}
+\author{Author: Teguh Permadi}
+\date{7 Desember 2025}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{fancy}
+
+\section*{PAKET A}
+\noindent \textbf{Instruksi:} Kerjakan soal-soal berikut dengan teliti. Baca stimulus di dalam kotak dengan saksama sebelum menjawab pertanyaan.
+
+%===========================================================
+% MATEMATIKA PAKET A
+%===========================================================
+\section*{MATA PELAJARAN: MATEMATIKA}
+\textit{Topik: Bilangan Bulat Negatif dalam Konteks Nyata}
+
+% SOAL 1
+\begin{framed}
+\textbf{Stimulus 1: Suhu Kulkas} \\
+Ibu membuat es krim cokelat. Adonan es krim mula-mula bersuhu $25^{\circ}\text{C}$. Kemudian, adonan tersebut dimasukkan ke dalam \textit{freezer}. Setiap 10 menit, suhu adonan turun sebesar $3^{\circ}\text{C}$.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Berapakah suhu adonan es krim tersebut setelah berada di dalam \textit{freezer} selama 30 menit?
+    \begin{pilihan}
+        \item $16^{\circ}\text{C}$
+        \item $9^{\circ}\text{C}$
+        \item $-5^{\circ}\text{C}$
+        \item $19^{\circ}\text{C}$
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 2
+\begin{framed}
+\textbf{Stimulus 2: Menyelam di Bunaken} \\
+Seorang penyelam sedang menikmati keindahan laut Bunaken. Mula-mula ia berada di kedalaman 2 meter di bawah permukaan laut. Karena melihat terumbu karang yang indah di bawahnya, ia turun lagi sejauh 5 meter. Setelah itu, ia naik 3 meter untuk memberi sinyal kepada temannya. (Posisi permukaan laut dianggap titik 0).
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Pilihan Ganda Kompleks)} Berdasarkan cerita di atas, manakah pernyataan yang benar mengenai posisi penyelam? (Pilih 2 jawaban benar)
+    \begin{checkboxlist}
+        \item Posisi awal penyelam ditulis sebagai $-2$.
+        \item Saat turun lagi 5 meter, operasi hitungnya adalah ditambah 5 ($+5$).
+        \item Posisi penyelam sebelum naik kembali adalah di kedalaman 7 meter ($-7$).
+        \item Posisi akhir penyelam berada di kedalaman 10 meter.
+    \end{checkboxlist}
+\end{enumerate}
+
+% SOAL 3
+\begin{framed}
+\textbf{Stimulus 3: Lomba Cerdas Cermat} \\
+Dalam sebuah lomba, aturannya adalah sebagai berikut:
+\begin{itemize}[noitemsep]
+    \item Jawaban benar mendapat poin $+4$.
+    \item Jawaban salah mendapat poin $-2$.
+    \item Tidak menjawab mendapat poin $0$.
+\end{itemize}
+Budi menjawab 5 soal benar, 3 soal salah, dan 2 soal tidak dijawab.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Benar/Salah)} Tentukan apakah pernyataan berikut Benar atau Salah berdasarkan stimulus di atas! \\
+    \textit{"Total pengurangan poin yang didapat Budi karena jawaban salah adalah 6 poin."}
+    \begin{center}
+        \textbf{( BENAR / SALAH )}
+    \end{center}
+\end{enumerate}
+
+% SOAL 4
+\begin{framed}
+\textbf{Stimulus 4: Perubahan Suhu Kota} \\
+Di kota Tokyo pada siang hari suhunya $5^{\circ}\text{C}$. Ketika malam hari tiba, suhu turun drastis sebesar $8^{\circ}\text{C}$. Keesokan paginya, matahari bersinar cerah sehingga suhu naik kembali sebesar $4^{\circ}\text{C}$.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Berapakah suhu kota Tokyo pada pagi hari tersebut?
+    \begin{pilihan}
+        \item $1^{\circ}\text{C}$
+        \item $-1^{\circ}\text{C}$
+        \item $3^{\circ}\text{C}$
+        \item $-3^{\circ}\text{C}$
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 5
+\begin{framed}
+\textbf{Stimulus 5: Air dalam Gelas} \\
+Segelas air panas bersuhu $60^{\circ}\text{C}$ dibiarkan di atas meja. Suhu air tersebut turun $2^{\circ}\text{C}$ setiap 3 menit.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(HOTS)} Jika Andi ingin meminum air tersebut saat suhunya mencapai $40^{\circ}\text{C}$, berapa lama Andi harus menunggu?
+    \begin{pilihan}
+        \item 10 menit
+        \item 20 menit
+        \item 30 menit
+        \item 40 menit
+    \end{pilihan}
+\end{enumerate}
+
+%===========================================================
+% IPAS PAKET A
+%===========================================================
+\section*{MATA PELAJARAN: IPAS}
+\textit{Topik: Rangka dan Sendi}
+
+% SOAL 6
+\begin{framed}
+\textbf{Stimulus 1: Bermain Bola} \\
+Rian sedang menendang bola ke arah gawang dengan kuat. Gerakan menendang ini melibatkan tulang paha dan tulang kering yang dihubungkan oleh lutut.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Sendi yang bekerja pada lutut Rian saat menendang bola, memiliki cara kerja yang sama dengan...
+    \begin{pilihan}
+        \item Gerakan memutar kepala
+        \item Gerakan engsel pada pintu
+        \item Gerakan pergelangan tangan memutar
+        \item Gerakan tulang ibu jari
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 7
+\begin{framed}
+\textbf{Stimulus 2: Pemanasan Sebelum Olahraga} \\
+Pak Guru meminta siswa melakukan pemanasan.
+\begin{enumerate}[noitemsep]
+    \item Siswa memutar lengan ke segala arah (berporos pada bahu).
+    \item Siswa menggelengkan kepala ke kiri dan ke kanan.
+\end{enumerate}
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Pilihan Ganda Kompleks)} Berdasarkan aktivitas di atas, pernyataan yang tepat adalah... (Pilih 2 jawaban)
+    \begin{checkboxlist}
+        \item Gerakan nomor 1 melibatkan sendi peluru.
+        \item Gerakan nomor 2 melibatkan sendi engsel.
+        \item Sendi pada bahu memungkinkan gerakan ke segala arah.
+        \item Sendi pada leher hanya bisa bergerak satu arah saja.
+    \end{checkboxlist}
+\end{enumerate}
+
+% SOAL 8
+\begin{framed}
+\textbf{Stimulus 3: Mengupas Jeruk} \\
+Sinta sedang mengupas buah jeruk. Ia menggunakan ibu jarinya untuk membuka kulit jeruk tersebut. Gerakan ibu jari Sinta sangat fleksibel, bisa ke samping dan ke depan.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Benar/Salah)} Hubungan antar tulang pada pangkal ibu jari Sinta disebut Sendi Pelana.
+    \begin{center}
+        \textbf{( BENAR / SALAH )}
+    \end{center}
+\end{enumerate}
+
+% SOAL 9
+\begin{framed}
+\textbf{Stimulus 4: Rangka Manusia} \\
+Perhatikan fungsi rangka berikut:
+\begin{enumerate}[noitemsep]
+    \item Tempat melekatnya otot.
+    \item Melindungi organ vital (jantung dan paru-paru).
+    \item Menegakkan tubuh.
+\end{enumerate}
+\end{framed}
+\begin{enumerate}[resume]
+    \item Tulang yang memiliki fungsi utama seperti pada stimulus 4 nomor 2 adalah...
+    \begin{pilihan}
+        \item Tulang tengkorak
+        \item Tulang rusuk dan tulang dada
+        \item Tulang panggul
+        \item Tulang belakang
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 10
+\begin{framed}
+\textbf{Stimulus 5: Cedera Olahraga} \\
+Seorang atlet terjatuh dan mengalami rasa nyeri hebat pada pergelangan tangannya. Dokter menjelaskan bahwa sendi yang menghubungkan tulang telapak tangan dan tulang jari tangan mengalami gangguan. Sendi ini memungkinkan gerakan meluncur antar tulang.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Sendi yang dimaksud oleh dokter adalah...
+    \begin{pilihan}
+        \item Sendi Geser
+        \item Sendi Putar
+        \item Sendi Peluru
+        \item Sendi Engsel
+    \end{pilihan}
+\end{enumerate}
+
+%===========================================================
+% BAHASA INDONESIA PAKET A
+%===========================================================
+\section*{MATA PELAJARAN: BAHASA INDONESIA}
+\textit{Topik: Ide Pokok Paragraf (Deduktif/Induktif)}
+
+% SOAL 11
+\begin{framed}
+\textbf{Stimulus 1: Teks Bacaan "Kebersihan"} \\
+(1) Sampah plastik sangat sulit terurai oleh tanah. (2) Jika dibakar, asapnya dapat mencemari udara dan mengganggu pernapasan. (3) Jika dibuang ke sungai, sampah ini dapat menyumbat aliran air dan menyebabkan banjir. (4) Oleh karena itu, sampah plastik merupakan masalah lingkungan yang serius jika tidak ditangani dengan benar.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Ide pokok paragraf di atas terletak pada kalimat nomor...
+    \begin{pilihan}
+        \item (1)
+        \item (2)
+        \item (3)
+        \item (4)
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 12
+\begin{framed}
+\textbf{Stimulus 2: Teks Bacaan "Manfaat Wortel"} \\
+Wortel adalah sayuran yang kaya akan vitamin A. Kandungan beta-karoten di dalamnya sangat baik untuk menjaga kesehatan mata. Selain itu, wortel juga mengandung serat yang dapat melancarkan pencernaan. Mengonsumsi wortel secara rutin dapat meningkatkan kekebalan tubuh. Jadi, wortel memiliki banyak khasiat bagi kesehatan tubuh manusia.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Pilihan Ganda Kompleks)} Berdasarkan paragraf di atas, manakah pernyataan yang benar? (Pilih 2 jawaban)
+    \begin{checkboxlist}
+        \item Paragraf tersebut termasuk jenis paragraf Induktif.
+        \item Kalimat utama terletak di awal paragraf.
+        \item Ide pokoknya adalah "Wortel memiliki banyak khasiat bagi kesehatan".
+        \item Paragraf tersebut membahas cara menanam wortel.
+    \end{checkboxlist}
+\end{enumerate}
+
+% SOAL 13
+\begin{framed}
+\textbf{Stimulus 3: Teks Bacaan "Disiplin"} \\
+Kedisiplinan sangat penting diterapkan di lingkungan sekolah. Siswa yang disiplin akan datang tepat waktu dan tidak terlambat mengikuti pelajaran. Mereka juga akan mengumpulkan tugas sesuai jadwal yang ditentukan. Dengan disiplin, suasana belajar menjadi kondusif dan prestasi siswa dapat meningkat.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Benar/Salah)} Paragraf di atas adalah contoh paragraf Deduktif karena ide pokoknya berada di awal paragraf.
+    \begin{center}
+        \textbf{( BENAR / SALAH )}
+    \end{center}
+\end{enumerate}
+
+% SOAL 14
+\begin{framed}
+\textbf{Stimulus 4: Teks Bacaan "Hutan Bakau"} \\
+Hutan bakau memiliki akar tunjang yang kuat. Akar ini berfungsi menahan gelombang ombak laut agar tidak mengikis daratan. Kumpulan pohon bakau juga menjadi tempat tinggal bagi ikan-ikan kecil dan kepiting. Selain itu, hutan bakau mampu menyerap karbon dioksida yang cukup besar. Itulah sebabnya, hutan bakau sangat penting untuk mencegah abrasi pantai.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Apa ide pokok dari paragraf tersebut?
+    \begin{pilihan}
+        \item Bentuk akar tunjang pada pohon bakau.
+        \item Hutan bakau tempat tinggal ikan kecil.
+        \item Kemampuan hutan bakau menyerap karbon.
+        \item Pentingnya hutan bakau untuk mencegah abrasi.
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 15
+\begin{framed}
+\textbf{Stimulus 5: Analisis Paragraf} \\
+"Banjir yang melanda kota A disebabkan oleh curah hujan yang tinggi. Selain itu, sistem drainase yang buruk memperparah keadaan. Banyak warga membuang sampah sembarangan ke selokan. Penebangan pohon di daerah resapan air juga turut andil. Ternyata, banjir di kota A disebabkan oleh faktor alam dan ulah manusia."
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(HOTS)} Mengapa paragraf di atas disebut paragraf Induktif?
+    \begin{pilihan}
+        \item Karena membahas masalah banjir secara umum.
+        \item Karena kalimat utamanya berupa kesimpulan yang terletak di akhir.
+        \item Karena kalimat penjelasnya ada di akhir paragraf.
+        \item Karena menceritakan urutan kejadian banjir.
+    \end{pilihan}
+\end{enumerate}
+
+\newpage
+%===========================================================
+% PAKET B (HALAMAN BARU)
+%===========================================================
+\section*{PAKET B}
+\noindent \textbf{Instruksi:} Kerjakan soal-soal berikut. Paket ini memiliki konteks soal yang berbeda namun ruang lingkup materi yang sama dengan Paket A.
+
+%===========================================================
+% MATEMATIKA PAKET B
+%===========================================================
+\section*{MATA PELAJARAN: MATEMATIKA}
+
+% SOAL 1
+\begin{framed}
+\textbf{Stimulus 1: Lift Gedung Bertingkat} \\
+Sebuah gedung pencakar langit memiliki lantai di atas tanah dan lantai bawah tanah (basement). Bayu berada di lantai 8. Ia turun 10 lantai untuk mengambil mobilnya yang diparkir di \textit{basement}. Setelah itu, ia naik kembali 4 lantai untuk menjemput temannya di lobi. (Lantai dasar dianggap titik 0, lantai bawah tanah bernilai negatif).
+\end{framed}
+\begin{enumerate}[resume]
+    \item Di lantai berapakah mobil Bayu diparkir?
+    \begin{pilihan}
+        \item Lantai 2
+        \item Lantai -2
+        \item Lantai -18
+        \item Lantai 18
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 2
+\begin{framed}
+\textbf{Stimulus 2: Perbedaan Suhu Kota} \\
+Pada musim dingin, suhu di kota Moskow mencapai $-5^{\circ}\text{C}$. Pada saat yang sama, suhu di kota Jakarta yang sedang musim hujan adalah $28^{\circ}\text{C}$.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Berapakah selisih suhu antara kota Jakarta dan kota Moskow?
+    \begin{pilihan}
+        \item $23^{\circ}\text{C}$
+        \item $33^{\circ}\text{C}$
+        \item $-33^{\circ}\text{C}$
+        \item $25^{\circ}\text{C}$
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 3
+\begin{framed}
+\textbf{Stimulus 3: Aturan Skor Olimpiade} \\
+Dalam olimpiade matematika, panitia membuat aturan penilaian sebagai berikut:
+\begin{itemize}[noitemsep]
+    \item Jawaban Benar (B) = poin $+5$
+    \item Jawaban Salah (S) = poin $-1$
+    \item Tidak Menjawab (K) = poin $0$
+\end{itemize}
+Doni mengerjakan 20 soal. Ia berhasil menjawab benar 15 soal, salah 3 soal, dan sisanya tidak dikerjakan.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Pilihan Ganda Kompleks)} Manakah pernyataan yang benar mengenai skor Doni? (Pilih 2 jawaban)
+    \begin{checkboxlist}
+        \item Doni mendapatkan total poin 75 dari jawaban benar.
+        \item Total pengurangan poin Doni karena jawaban salah adalah 3 poin.
+        \item Skor akhir yang diperoleh Doni adalah 72.
+        \item Doni tidak menjawab 5 soal.
+    \end{checkboxlist}
+\end{enumerate}
+
+% SOAL 4
+\begin{framed}
+\textbf{Stimulus 4: Lumba-lumba dan Burung} \\
+Seekor lumba-lumba sedang berenang pada kedalaman 8 meter di bawah permukaan laut. Tepat di atasnya, seekor burung camar terbang pada ketinggian 12 meter di atas permukaan laut.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Benar/Salah)} Jarak vertikal antara burung camar dan lumba-lumba adalah 4 meter.
+    \begin{center}
+        \textbf{( BENAR / SALAH )}
+    \end{center}
+\end{enumerate}
+
+% SOAL 5
+\begin{framed}
+\textbf{Stimulus 5: Menyimpan Daging} \\
+Ibu membeli daging sapi segar di pasar. Suhu awal daging tersebut adalah $26^{\circ}\text{C}$. Daging tersebut kemudian dimasukkan ke dalam \textit{freezer}. Suhu daging turun $4^{\circ}\text{C}$ setiap 15 menit.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(HOTS)} Berapakah suhu daging setelah disimpan selama 1 jam di dalam \textit{freezer}?
+    \begin{pilihan}
+        \item $10^{\circ}\text{C}$
+        \item $16^{\circ}\text{C}$
+        \item $22^{\circ}\text{C}$
+        \item $-4^{\circ}\text{C}$
+    \end{pilihan}
+\end{enumerate}
+
+%===========================================================
+% IPAS PAKET B
+%===========================================================
+\section*{MATA PELAJARAN: IPAS}
+
+% SOAL 6
+\begin{framed}
+\textbf{Stimulus 1: Gerakan Barbel} \\
+Ayah sedang berolahraga angkat beban (barbel). Ia menekuk dan meluruskan tangannya berulang kali. Gerakan ini berpusat pada siku yang menghubungkan lengan atas dan lengan bawah.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Sendi yang berperan pada siku Ayah memiliki arah gerak yang sama dengan sendi pada...
+    \begin{pilihan}
+        \item Pangkal paha
+        \item Ruas jari kaki
+        \item Leher
+        \item Bahu
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 7
+\begin{framed}
+\textbf{Stimulus 2: Menoleh saat Dipanggil} \\
+Ketika sedang berjalan, Siti dipanggil oleh temannya dari arah samping. Siti pun menolehkan kepalanya ke kiri tanpa memutar seluruh badannya.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Gerakan menoleh yang dilakukan Siti dimungkinkan karena adanya sendi...
+    \begin{pilihan}
+        \item Putar
+        \item Pelana
+        \item Geser
+        \item Engsel
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 8
+\begin{framed}
+\textbf{Stimulus 3: Atlet Senam Lantai} \\
+Seorang atlet senam lantai melakukan gerakan memutar kaki membentuk lingkaran indah. Gerakan ini berpusat pada hubungan antara tulang paha dan tulang panggul.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Pilihan Ganda Kompleks)} Pernyataan yang tepat mengenai sendi yang digunakan atlet tersebut adalah... (Pilih 2 jawaban)
+    \begin{checkboxlist}
+        \item Sendi tersebut bernama sendi peluru.
+        \item Sendi tersebut hanya bisa bergerak satu arah saja.
+        \item Sendi tersebut memungkinkan gerakan ke segala arah.
+        \item Sendi tersebut bernama sendi pelana.
+    \end{checkboxlist}
+\end{enumerate}
+
+% SOAL 9
+\begin{framed}
+\textbf{Stimulus 4: Tulang Belakang} \\
+Tulang belakang manusia terdiri dari ruas-ruas tulang pendek yang tersusun rapi. Antara satu ruas dengan ruas lainnya dihubungkan oleh sendi yang memungkinkan gerakan terbatas, seperti membungkuk atau meliuk sedikit.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Benar/Salah)} Jenis sendi yang menghubungkan ruas-ruas tulang belakang adalah Sendi Geser.
+    \begin{center}
+        \textbf{( BENAR / SALAH )}
+    \end{center}
+\end{enumerate}
+
+% SOAL 10
+\begin{framed}
+\textbf{Stimulus 5: Struktur Tengkorak} \\
+Perhatikan gambar rangka kepala (tengkorak). Tulang-tulang penyusun tengkorak tersambung sangat kuat dan tidak dapat digerakkan. Hal ini sangat penting untuk fungsi utamanya.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Apa fungsi utama dari struktur tulang tengkorak yang keras dan kaku tersebut?
+    \begin{pilihan}
+        \item Membantu proses mengunyah makanan.
+        \item Melindungi otak dari benturan.
+        \item Menegakkan posisi kepala.
+        \item Tempat melekatnya otot leher.
+    \end{pilihan}
+\end{enumerate}
+
+%===========================================================
+% BAHASA INDONESIA PAKET B
+%===========================================================
+\section*{MATA PELAJARAN: BAHASA INDONESIA}
+
+% SOAL 11
+\begin{framed}
+\textbf{Stimulus 1: Teks "Manfaat Internet"} \\
+Internet memberikan banyak manfaat bagi pelajar. Dengan internet, siswa dapat mencari referensi pelajaran yang luas dari berbagai negara. Internet juga memudahkan siswa berdiskusi jarak jauh dengan teman sekelas. Selain itu, banyak aplikasi belajar \textit{online} yang bisa diakses melalui internet untuk pendalaman materi.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Berdasarkan letak kalimat utamanya, paragraf di atas termasuk jenis paragraf...
+    \begin{pilihan}
+        \item Induktif
+        \item Deduktif
+        \item Campuran
+        \item Narasi
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 12
+\begin{framed}
+\textbf{Stimulus 2: Teks "Musim Hujan"} \\
+Saluran air di depan rumah warga mulai dibersihkan dari sampah. Genting-genting rumah yang bocor segera diperbaiki. Warga juga mulai menyiapkan obat-obatan dan vitamin untuk menjaga daya tahan tubuh. Tampaknya, warga desa Sukamaju sedang bersiap menghadapi datangnya musim hujan.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Pilihan Ganda Kompleks)} Manakah pernyataan yang benar terkait paragraf di atas? (Pilih 2 jawaban)
+    \begin{checkboxlist}
+        \item Kalimat utama terletak pada kalimat terakhir.
+        \item Paragraf tersebut dikembangkan dengan pola Deduktif.
+        \item Ide pokok paragraf adalah "Persiapan warga menghadapi musim hujan".
+        \item Kalimat pertama adalah kalimat utama.
+    \end{checkboxlist}
+\end{enumerate}
+
+% SOAL 13
+\begin{framed}
+\textbf{Stimulus 3: Teks "Kelinci"} \\
+Hewan ini memiliki dua telinga yang panjang dan tegak. Gigi depannya kuat dan biasa digunakan untuk mengerat wortel. Bulunya halus dengan warna yang bervariasi seperti putih, cokelat, atau hitam. Cara bergeraknya pun unik, yaitu dengan melompat. Itulah ciri-ciri fisik kelinci yang menggemaskan.
+\end{framed}
+\begin{enumerate}[resume]
+    \item Ide pokok dari paragraf deskripsi di atas adalah...
+    \begin{pilihan}
+        \item Makanan kesukaan kelinci.
+        \item Warna bulu kelinci.
+        \item Ciri-ciri fisik kelinci.
+        \item Cara kelinci bergerak.
+    \end{pilihan}
+\end{enumerate}
+
+% SOAL 14
+\begin{framed}
+\textbf{Stimulus 4: Teks "Sarapan Sehat"} \\
+Sarapan memberikan energi yang dibutuhkan tubuh untuk beraktivitas seharian. Sarapan juga membantu otak untuk lebih fokus saat menerima pelajaran di sekolah. Orang yang rutin sarapan cenderung memiliki suasana hati yang lebih baik dibanding yang tidak. Oleh sebab itu, sarapan pagi sangat penting bagi kesehatan dan produktivitas kita.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(Benar/Salah)} Paragraf di atas memiliki ide pokok di awal paragraf (Deduktif).
+    \begin{center}
+        \textbf{( BENAR / SALAH )}
+    \end{center}
+\end{enumerate}
+
+% SOAL 15
+\begin{framed}
+\textbf{Stimulus 5: Analisis Logika Paragraf} \\
+(1) Bunga melati memiliki wangi yang semerbak. (2) Bunga mawar memiliki bentuk kelopak yang indah dan berduri. (3) Bunga anggrek memiliki variasi warna yang memukau mata. (4) Setiap bunga memiliki keunikan dan keindahannya masing-masing.
+\end{framed}
+\begin{enumerate}[resume]
+    \item \textbf{(HOTS)} Jika siswa diminta mengubah paragraf Induktif di atas menjadi paragraf Deduktif, maka urutan kalimat yang tepat adalah...
+    \begin{pilihan}
+        \item (4) - (1) - (2) - (3)
+        \item (1) - (2) - (3) - (4)
+        \item (3) - (2) - (1) - (4)
+        \item (4) - (3) - (2) - (1)
+    \end{pilihan}
+\end{enumerate}
+
+
+\newpage
+%===========================================================
+% KUNCI JAWABAN
+%===========================================================
+\section*{KUNCI JAWABAN DAN PEMBAHASAN}
+\small % Memperkecil font agar muat lebih banyak
+
+\subsection*{PAKET A}
+
+\textbf{MATEMATIKA}
+\begin{enumerate}
+    \item \textbf{A ($16^{\circ}\text{C}$)} \\
+    \textit{Pembahasan:} Suhu awal $25^{\circ}\text{C}$. Waktu 30 menit, penurunan tiap 10 menit (3 kali kejadian). Total turun: $3 \times 3^{\circ} = 9^{\circ}$. Suhu akhir: $25 - 9 = 16$.
+    \item \textbf{1 dan 3 (Posisi awal -2 dan Posisi sebelum naik -7)} \\
+    \textit{Pembahasan:} Posisi awal 2 meter di bawah laut = $-2$. Turun 5 meter = $-2 - 5 = -7$.
+    \item \textbf{BENAR} \\
+    \textit{Pembahasan:} Jawaban salah 3 soal. Poin per salah $-2$. Total = $3 \times (-2) = -6$. (Berarti pengurangan poin sebesar 6).
+    \item \textbf{A ($1^{\circ}\text{C}$)} \\
+    \textit{Pembahasan:} $5 - 8 + 4 = -3 + 4 = 1^{\circ}\text{C}$.
+    \item \textbf{C (30 menit)} \\
+    \textit{Pembahasan:} Selisih suhu $60 - 40 = 20^{\circ}$. Kecepatan turun $2^{\circ}$/3 menit. Butuh 10 kali penurunan ($20:2$). Waktu = $10 \times 3$ menit = 30 menit.
+\end{enumerate}
+
+\textbf{IPAS}
+\begin{enumerate}[resume]
+    \item \textbf{B (Gerakan engsel pada pintu)} \\
+    \textit{Pembahasan:} Lutut adalah sendi engsel (satu arah).
+    \item \textbf{1 dan 3} \\
+    \textit{Pembahasan:} Bahu = sendi peluru (segala arah). Leher = sendi putar, bukan engsel.
+    \item \textbf{BENAR} \\
+    \textit{Pembahasan:} Pangkal ibu jari adalah sendi pelana (dua arah).
+    \item \textbf{B (Tulang rusuk dan tulang dada)} \\
+    \textit{Pembahasan:} Melindungi jantung/paru-paru. Tengkorak melindungi otak.
+    \item \textbf{A (Sendi Geser)} \\
+    \textit{Pembahasan:} Tulang pergelangan tangan bergeser satu sama lain.
+\end{enumerate}
+
+\textbf{BAHASA INDONESIA}
+\begin{enumerate}[resume]
+    \item \textbf{D (4)} \\
+    \textit{Pembahasan:} Kalimat (4) adalah simpulan (induktif) yang ditandai kata "Oleh karena itu".
+    \item \textbf{1 dan 3} \\
+    \textit{Pembahasan:} Kalimat utama di akhir ("Jadi, wortel..."), maka jenisnya Induktif.
+    \item \textbf{BENAR} \\
+    \textit{Pembahasan:} Ide pokok tentang pentingnya disiplin ada di kalimat pertama.
+    \item \textbf{D (Pentingnya hutan bakau...)} \\
+    \textit{Pembahasan:} Paragraf merinci fungsi bakau dan menyimpulkan pentingnya bakau untuk cegah abrasi di akhir.
+    \item \textbf{B} \\
+    \textit{Pembahasan:} Ciri paragraf induktif adalah kalimat utama berupa kesimpulan yang diletakkan di akhir paragraf.
+\end{enumerate}
+
+\hrulefill
+
+\subsection*{PAKET B}
+
+\textbf{MATEMATIKA}
+\begin{enumerate}
+    \item \textbf{B (Lantai -2)} \\
+    \textit{Pembahasan:} $8 - 10 = -2$.
+    \item \textbf{B ($33^{\circ}\text{C}$)} \\
+    \textit{Pembahasan:} Selisih = Nilai Besar - Nilai Kecil. $28 - (-5) = 28 + 5 = 33$.
+    \item \textbf{1 dan 3} \\
+    \textit{Pembahasan:} Benar: $15 \times 5 = 75$. Salah: $3 \times (-1) = -3$. Skor total: $75 - 3 = 72$. Kosong: $20 - 18 = 2$ soal.
+    \item \textbf{SALAH} \\
+    \textit{Pembahasan:} Burung (+12), Lumba-lumba (-8). Jarak = $12 - (-8) = 20$ meter. Bukan 4 meter.
+    \item \textbf{A ($10^{\circ}\text{C}$)} \\
+    \textit{Pembahasan:} 1 jam = 60 menit. Frekuensi turun = $60:15 = 4$ kali. Total turun = $4 \times 4^{\circ} = 16^{\circ}$. Akhir = $26 - 16 = 10^{\circ}$.
+\end{enumerate}
+
+\textbf{IPAS}
+\begin{enumerate}[resume]
+    \item \textbf{B (Ruas jari kaki)} \\
+    \textit{Pembahasan:} Siku adalah sendi engsel (satu arah), sama seperti ruas jari.
+    \item \textbf{A (Putar)} \\
+    \textit{Pembahasan:} Menoleh kiri kanan adalah fungsi sendi putar di leher (atlas).
+    \item \textbf{1 dan 3} \\
+    \textit{Pembahasan:} Paha dan panggul dihubungkan sendi peluru (segala arah).
+    \item \textbf{BENAR} \\
+    \textit{Pembahasan:} Ruas tulang belakang dihubungkan sendi geser.
+    \item \textbf{B (Melindungi otak)} \\
+    \textit{Pembahasan:} Fungsi utama tengkorak (sendi mati).
+\end{enumerate}
+
+\textbf{BAHASA INDONESIA}
+\begin{enumerate}[resume]
+    \item \textbf{B (Deduktif)} \\
+    \textit{Pembahasan:} Kalimat utama "Internet memberikan banyak manfaat..." terletak di awal.
+    \item \textbf{1 dan 3} \\
+    \textit{Pembahasan:} Diawali rincian peristiwa, diakhiri kesimpulan warga bersiap menghadapi hujan (Induktif).
+    \item \textbf{C (Ciri-ciri fisik kelinci)} \\
+    \textit{Pembahasan:} Paragraf mendeskripsikan telinga, gigi, bulu.
+    \item \textbf{SALAH} \\
+    \textit{Pembahasan:} Paragraf ini Induktif. Kalimat utama di akhir ("Oleh sebab itu...").
+    \item \textbf{A (4-1-2-3)} \\
+    \textit{Pembahasan:} Deduktif = Umum ke Khusus. Kalimat (4) paling umum ("Setiap bunga..."), diikuti contoh khusus (Melati, Mawar, Anggrek).
+\end{enumerate}
+
+\end{document}

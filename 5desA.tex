@@ -1,0 +1,269 @@
+\documentclass[12pt, a4paper]{article}
+
+% --- PENGATURAN HALAMAN & PAKET ---
+\usepackage{geometry}
+\geometry{
+    top=2cm,
+    bottom=2cm,
+    left=2cm,
+    right=2cm
+}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{indonesian}
+
+% --- PENGATURAN FONT (Ganti nama file sesuai file .ttf yang diupload) ---
+% Pastikan file font ada di folder project jika menggunakan Overleaf
+% Contoh: NotoSansJavanese-Regular.ttf
+\newfontfamily\aksarajawa{Javanese.ttf}[
+    Script=Javanese, 
+    Scale=2.5, 
+    WordSpace=1.5
+]
+
+% Jika ingin support Arab (opsional sesuai instruksi)
+\setotherlanguage{arabic}
+\newfontfamily\arabicfont{Amiri}[Script=Arabic, Scale=1.4]
+
+% Paket Tambahan
+\usepackage{framed}      % Untuk kotak stimulus
+\usepackage{enumitem}    % Untuk kustomisasi list/nomor soal
+\usepackage{amsmath}     % Untuk simbol matematika
+\usepackage{amssymb}     % Untuk simbol checkbox
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tabularx}
+
+% --- DEFINISI WARNA & KOTAK ---
+\definecolor{shadecolor}{RGB}{240, 240, 240} % Abu-abu muda untuk stimulus
+
+% --- JUDUL DOKUMEN ---
+\title{\vspace{-2cm}\textbf{Latihan Soal Harian & Drilling}}
+\author{Author: Teguh Permadi}
+\date{Jumat, 5 Desember 2025}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+
+\section*{Mata Pelajaran: Matematika}
+\textbf{Topik:} Bilangan Bulat Negatif (Konteks Nyata \& Garis Bilangan)
+
+% --- STIMULUS 1 ---
+\begin{framed}
+    \textbf{Stimulus 1: Suhu di Berbagai Kota}
+    
+    Andi sedang melihat prakiraan cuaca dunia di internet. Ia mencatat suhu di empat kota pada pukul 03.00 pagi sebagai berikut:
+    \begin{itemize}[itemsep=0pt]
+        \item \textbf{Kota A:} $2^{\circ}\text{C}$ di bawah nol.
+        \item \textbf{Kota B:} $15^{\circ}\text{C}$ di atas nol.
+        \item \textbf{Kota C:} $8^{\circ}\text{C}$ di bawah nol.
+        \item \textbf{Kota D:} Tepat pada titik beku ($0^{\circ}\text{C}$).
+    \end{itemize}
+\end{framed}
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    % Soal 1
+    \item Penulisan bilangan bulat yang tepat untuk suhu di Kota C adalah ....
+    \begin{enumerate}[label=\Alph*.]
+        \item $8$
+        \item $-8$
+        \item $0,8$
+        \item $+8$
+    \end{enumerate}
+
+    % Soal 2
+    \item Berdasarkan Stimulus 1, tentukan pernyataan berikut \textbf{Benar} atau \textbf{Salah} dengan memberi tanda centang ($\checkmark$)!
+    \begin{center}
+    \begin{tabular}{|c|p{8cm}|c|c|}
+        \hline
+        \textbf{No} & \textbf{Pernyataan} & \textbf{Benar} & \textbf{Salah} \\
+        \hline
+        a. & Kota A lebih dingin daripada Kota C. & & \\
+        \hline
+        b. & Kota B adalah kota yang paling panas di antara keempatnya. & & \\
+        \hline
+    \end{tabular}
+    \end{center}
+\end{enumerate}
+
+% --- STIMULUS 2 ---
+\begin{framed}
+    \textbf{Stimulus 2: Menyelam di Bunaken}
+    
+    Seorang penyelam sedang mengamati terumbu karang. Posisi permukaan laut dianggap sebagai titik nol ($0$).
+    \begin{itemize}[itemsep=0pt]
+        \item Penyelam berada di kedalaman \textbf{12 meter} di bawah permukaan laut.
+        \item Seekor burung camar terbang \textbf{5 meter} di atas permukaan laut.
+        \item Ikan badut berenang tepat \textbf{3 meter} di atas penyelam tersebut.
+    \end{itemize}
+\end{framed}
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \setcounter{enumi}{2}
+    % Soal 3
+    \item \textbf{(Pilihan Ganda Kompleks)} Pilihlah dua pernyataan yang \textbf{benar} berdasarkan posisi garis bilangan vertikal! (Berikan tanda $\checkmark$)
+    \begin{itemize}[label=$\square$]
+        \item Posisi penyelam ditulis sebagai $-12$.
+        \item Posisi ikan badut berada pada bilangan $-15$.
+        \item Jarak antara burung camar dan permukaan laut adalah $-5$.
+        \item Posisi ikan badut ditulis sebagai $-9$ (karena $-12 + 3$).
+    \end{itemize}
+
+    % Soal 4
+    \item Jika penyelam ingin naik ke permukaan laut untuk mengambil napas, berapa meter jarak yang harus ia tempuh dari posisi awalnya? \\
+    \textbf{Jawab:} ................................................................. meter.
+
+    % Soal 5
+    \item \textbf{(HOTS - Analisis)} Perhatikan ilustrasi garis bilangan berikut:
+    \[ \dots \quad -5 \quad -4 \quad \mathbf{A} \quad -2 \quad -1 \quad 0 \quad 1 \quad \mathbf{B} \quad 3 \quad \dots \]
+    Jika huruf \textbf{A} dan \textbf{B} mewakili sebuah bilangan bulat, hitunglah selisih antara nilai B dan nilai A! \\
+    \textbf{Jawab:} .................................................................
+\end{enumerate}
+
+\vspace{0.5cm}
+\hrule
+\vspace{0.5cm}
+
+\section*{Mata Pelajaran: Bahasa Jawa}
+\textbf{Topik:} Teks Persuasi lan Sesanti (Slogan)
+
+% --- STIMULUS 3 ---
+\begin{framed}
+    \textbf{Stimulus 3: Jaga Karesikan}
+    
+    \textbf{Wacanen teks ing ngisor iki!} \\
+    Kali ing desa kita saiki wis akeh uwuhe. Banyu sing maune bening saiki dadi buthek lan ambune ora enak. Menawa udan deres, banyu kali asring mbludak menyang omah warga. Mula saka iku, ayo padha ngresiki kali saben dina Minggu. Aja buwang sampah ing kali supaya desa kita tetep asri lan adoh saka banjir.
+\end{framed}
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \setcounter{enumi}{5}
+    % Soal 6
+    \item Miturut isine, wacan ing dhuwur kalebu jinis teks ....
+    \begin{enumerate}[label=\Alph*.]
+        \item Deskripsi
+        \item Narasi
+        \item Persuasi
+        \item Argumentasi
+    \end{enumerate}
+
+    % Soal 7
+    \item \textbf{(Pilihan Ganda Kompleks)} Tandhani (centang) ciri-ciri teks persuasi sing ana ing wacan "Jaga Karesikan"!
+    \begin{itemize}[label=$\square$]
+        \item Isine ngajak utawa ngimbau wong liya.
+        \item Ana tembung "ayo" utawa "mula saka iku".
+        \item Mung nyritakake kedadeyan sejarah.
+        \item Migunakake basa sing angel dimangerteni.
+    \end{itemize}
+\end{enumerate}
+
+% --- STIMULUS 4 ---
+\begin{framed}
+    \textbf{Stimulus 4: Tulisan ing Tembok Sekolah}
+    
+    Ing tembok gapura sekolah ana tulisan gedhe mawa Aksara Jawa:
+    
+    \begin{center}
+        % Contoh Aksara Jawa: "Sepi ing pamrih rame ing gawe"
+        {\aksarajawa ꦱꦼꦥꦶꦲꦶꦁꦥꦩ꧀ꦫꦶꦃ꧈ꦫꦩꦺꦲꦶꦁꦒꦮꦺ}
+    \end{center}
+    
+    Sing unine (Latin): \textbf{"Sepi ing Pamrih, Rame ing Gawe"}
+\end{framed}
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \setcounter{enumi}{7}
+    % Soal 8
+    \item Ukara "Sepi ing Pamrih, Rame ing Gawe" kalebu jinis \textbf{Sesanti} (Slogan/Semboyan), dudu pariwara (iklan). \\
+    \textbf{Jawaban:} (Benar / Salah) \textit{*Coret yang tidak perlu}
+
+    % Soal 9
+    \item \textbf{(HOTS - Analisis Makna)} Apa tegese (makna) saka sesanti kasebut?
+    \begin{enumerate}[label=\Alph*.]
+        \item Nyambut gawe mung yen ana opah (bayaran).
+        \item Sregep nyambut gawe tanpa ngarep-arep imbalan/pujian.
+        \item Wong sing kakehan omong nanging ora gelem kerja.
+        \item Suasana kerja sing sepi lan ora ana suwara.
+    \end{enumerate}
+
+    % Soal 10
+    \item Basa Jawa ngoko saka ukara ajakan iki: \textit{"Monggo sami njagi lingkungan sekolah"} yaiku .... \\
+    \textbf{Jawab:} .................................................................
+\end{enumerate}
+
+% --- HALAMAN BARU UNTUK KUNCI JAWABAN ---
+\newpage
+\section*{Kunci Jawaban \& Pembahasan}
+
+\subsection*{Matematika}
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \item \textbf{Jawaban: B (-8)}
+    \begin{itemize}
+        \item \textbf{Pembahasan:} Kata kunci "di bawah nol" menunjukkan bilangan bulat negatif. Jadi, $8^{\circ}\text{C}$ di bawah nol ditulis $-8$.
+    \end{itemize}
+
+    \item \textbf{Jawaban: a. Salah, b. Benar}
+    \begin{itemize}
+        \item \textbf{Analisis a:} Kota A ($-2$) letaknya lebih di kanan daripada Kota C ($-8$) pada garis bilangan, sehingga Kota A lebih panas/hangat, bukan lebih dingin.
+        \item \textbf{Analisis b:} Kota B ($15$) adalah satu-satunya bilangan positif yang paling besar, sehingga suhunya paling panas.
+    \end{itemize}
+
+    \item \textbf{Jawaban: Pernyataan 1 dan 4}
+    \begin{itemize}
+        \item Pernyataan 1: Di bawah laut = negatif ($-12$). \textbf{(Benar)}
+        \item Pernyataan 4: Ikan badut 3 meter \textit{di atas} penyelam. \\
+        Hitungan: $-12 + 3 = -9$. \textbf{(Benar)}
+    \end{itemize}
+
+    \item \textbf{Jawaban: 12 meter}
+    \begin{itemize}
+        \item \textbf{Langkah:} Jarak adalah nilai mutlak. Posisi awal $-12$. Untuk ke $0$, jaraknya adalah $|-12| = 12$ meter.
+    \end{itemize}
+
+    \item \textbf{Jawaban: 5}
+    \begin{itemize}
+        \item \textbf{Langkah 1 (Menentukan A):} Urutan mundur dari 0: $-1, -2, \mathbf{A}, -4$. Maka $A = -3$.
+        \item \textbf{Langkah 2 (Menentukan B):} Urutan maju dari 0: $1, \mathbf{B}, 3$. Maka $B = 2$.
+        \item \textbf{Langkah 3 (Selisih):} $B - A = 2 - (-3) = 2 + 3 = \mathbf{5}$.
+    \end{itemize}
+\end{enumerate}
+
+\subsection*{Bahasa Jawa}
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \setcounter{enumi}{5}
+    \item \textbf{Jawaban: C (Persuasi)}
+    \begin{itemize}
+        \item \textbf{Pembahasan:} Wacan kasebut isine ngajak warga supaya ngresiki kali. Iki ciri utama teks persuasi.
+    \end{itemize}
+
+    \item \textbf{Jawaban: Pilihan 1 lan 2}
+    \begin{itemize}
+        \item \textbf{Pembahasan:} Ciri teks persuasi yaiku nggunakake tembung pangajak (ayo, mangga) lan isine ngaruhi wong liya supaya nindakake soko (ngresiki kali).
+    \end{itemize}
+
+    \item \textbf{Jawaban: Benar}
+    \begin{itemize}
+        \item \textbf{Pembahasan:} Sesanti utawa slogan iku ukara cekak sing isine prinsip urip utawa ajakan moral, dudu kanggo komersial/dodolan.
+    \end{itemize}
+
+    \item \textbf{Jawaban: B}
+    \begin{itemize}
+        \item \textbf{Pembahasan:} "Sepi ing pamrih" tegese ora ngarepake imbalan. "Rame ing gawe" tegese sregep anggone nyambut gawe.
+    \end{itemize}
+
+    \item \textbf{Jawaban: "Ayo padha njaga lingkungan sekolah"}
+    \begin{itemize}
+        \item \textbf{Translasi:} 
+        \begin{itemize}
+            \item Monggo $\rightarrow$ Ayo.
+            \item Sami $\rightarrow$ Padha.
+            \item Njagi $\rightarrow$ Njaga.
+        \end{itemize}
+    \end{itemize}
+\end{enumerate}
+
+\end{document}

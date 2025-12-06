@@ -1,0 +1,327 @@
+\documentclass[12pt, a4paper]{article}
+
+% --- PENGATURAN HALAMAN & PAKET ---
+\usepackage{geometry}
+\geometry{
+    top=2cm,
+    bottom=2cm,
+    left=2cm,
+    right=2cm
+}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{indonesian}
+
+% --- PENGATURAN FONT (WAJIB XeLaTeX) ---
+% Ganti nama file sesuai file .ttf Aksara Jawa yang diupload (misal: Javanese.net.ttf)
+\newfontfamily\aksarajawa{Javanese.ttf}[
+    Script=Javanese, 
+    Scale=2.5, 
+    WordSpace=1.5
+]
+
+% Paket Tambahan
+\usepackage{framed}      % Untuk kotak stimulus
+\usepackage{enumitem}    % Untuk kustomisasi list/nomor soal
+\usepackage{amsmath}     % Untuk simbol matematika
+\usepackage{amssymb}     % Untuk simbol checkbox
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{fancybox} % Untuk kotak yang lebih menonjol
+
+% --- DEFINISI WARNA & KOTAK ---
+\definecolor{shadecolor}{RGB}{245, 245, 245} % Abu-abu muda untuk stimulus
+
+% --- JUDUL DOKUMEN ---
+\title{\vspace{-2cm}\textbf{Latihan Soal Harian & Drilling (Variasi A \& B)}}
+\author{Author: Teguh Permadi}
+\date{Jumat, 5 Desember 2025}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+
+% =========================================================================
+% === BAGIAN I: DRAFT SOAL A (ASLI) ===
+% =========================================================================
+
+\section*{Paket A: Penguatan Konsep Dasar}
+\hrule
+
+\subsection*{Matematika (5 Soal)}
+\textbf{Topik:} Bilangan Bulat Negatif (Konteks Nyata \& Garis Bilangan)
+
+% --- STIMULUS 1A ---
+\begin{framed}
+    \textbf{Stimulus 1A: Suhu di Berbagai Kota}
+    
+    Data suhu udara empat kota pada pukul 03.00 pagi: Kota A: $2^{\circ}\text{C}$ di bawah nol, Kota B: $15^{\circ}\text{C}$ di atas nol, Kota C: $8^{\circ}\text{C}$ di bawah nol, Kota D: $0^{\circ}\text{C}$.
+\end{framed}
+
+\begin{enumerate}[label=\textbf{A.\arabic*.}]
+    \item Penulisan bilangan bulat yang tepat untuk suhu di Kota C adalah ....
+    \begin{enumerate}[label=\Alph*.]
+        \item $8$ \item $-8$ \item $0,8$ \item $+8$
+    \end{enumerate}
+
+    \item Berdasarkan Stimulus 1A, tentukan pernyataan Benar atau Salah:
+    \begin{center}
+    \begin{tabular}{|p{8cm}|c|c|}
+        \hline
+        \textbf{Pernyataan} & \textbf{Benar} & \textbf{Salah} \\
+        \hline
+        Kota A lebih dingin daripada Kota C. & $\square$ & $\square$ \\
+        \hline
+        Kota B adalah kota yang paling panas di antara keempatnya. & $\square$ & $\square$ \\
+        \hline
+    \end{tabular}
+    \end{center}
+\end{enumerate}
+
+% --- STIMULUS 2A ---
+\begin{framed}
+    \textbf{Stimulus 2A: Menyelam di Bunaken}
+    
+    Permukaan laut adalah titik nol ($0$). Penyelam berada di kedalaman \textbf{12 meter} di bawah permukaan laut. Ikan badut berenang tepat \textbf{3 meter} di atas penyelam tersebut.
+\end{framed}
+
+\begin{enumerate}[label=\textbf{A.\arabic*.}]
+    \setcounter{enumi}{2}
+    \item \textbf{(Pilihan Ganda Kompleks)} Pilihlah dua pernyataan yang \textbf{benar}!
+    \begin{itemize}[label=$\square$]
+        \item Posisi penyelam ditulis sebagai $-12$.
+        \item Posisi ikan badut berada pada bilangan $-15$.
+        \item Posisi ikan badut ditulis sebagai $-9$.
+        \item Jarak antara burung camar ($+5$) dan permukaan laut adalah $-5$.
+    \end{itemize}
+
+    \item Jika penyelam ingin naik ke permukaan laut, berapa meter jarak yang harus ia tempuh dari posisi awalnya ($-12$)? \\
+    \textbf{Jawab:} ................................................................. meter.
+
+    \item \textbf{(HOTS)} Tentukan nilai A dan B dari garis bilangan: $\dots \quad -4 \quad \mathbf{A} \quad -2 \quad -1 \quad 0 \quad 1 \quad \mathbf{B} \quad 3 \quad \dots$. Hitunglah selisih antara nilai B dan nilai A ($B-A$): \\
+    \textbf{Jawab:} .................................................................
+\end{enumerate}
+
+\subsection*{Bahasa Jawa (5 Soal)}
+\textbf{Topik:} Teks Persuasi lan Sesanti (Slogan)
+
+% --- STIMULUS 3A ---
+\begin{framed}
+    \textbf{Stimulus 3A: Jaga Karesikan}
+    
+    Wacan iki isine ngajak warga supaya padha ngresiki kali saben dina Minggu lan aja buwang sampah ing kali.
+\end{framed}
+
+\begin{enumerate}[label=\textbf{A.\arabic*.}]
+    \setcounter{enumi}{5}
+    \item Miturut isine, wacan ing Stimulus 3A kalebu jinis teks ....
+    \begin{enumerate}[label=\Alph*.]
+        \item Deskripsi \item Narasi \item Persuasi \item Argumentasi
+    \end{enumerate}
+
+    \item Tandhani (centang) ciri-ciri teks persuasi sing ana ing wacan "Jaga Karesikan"!
+    \begin{itemize}[label=$\square$]
+        \item Isine ngajak utawa ngimbau wong liya.
+        \item Ana tembung "ayo" utawa "mula saka iku".
+        \item Mung nyritakake kedadeyan sejarah.
+        \item Migunakake basa sing angel dimangerteni.
+    \end{itemize}
+\end{enumerate}
+
+% --- STIMULUS 4A ---
+\begin{framed}
+    \textbf{Stimulus 4A: Sesanti Gotong Royong}
+    
+    Ing gapura sekolah ana tulisan gedhe mawa Aksara Jawa: \textbf{\textit{{\aksarajawa ꦱꦼꦥꦶꦲꦶꦁꦥꦩ꧀ꦫꦶꦃ꧈ꦫꦩꦺꦲꦶꦁꦒꦮꦺ}}}
+    (Latin: \textbf{Sepi ing Pamrih, Rame ing Gawe})
+\end{framed}
+
+\begin{enumerate}[label=\textbf{A.\arabic*.}]
+    \setcounter{enumi}{7}
+    \item Ukara ing Stimulus 4A kalebu jinis \textbf{Sesanti} (Slogan/Semboyan). (Benar / Salah) \textit{*(Coret yang tidak perlu)}
+
+    \item Apa tegese (makna) saka sesanti kasebut?
+    \begin{enumerate}[label=\Alph*.]
+        \item Nyambut gawe mung yen ana opah (bayaran).
+        \item Sregep nyambut gawe tanpa ngarep-arep imbalan/pujian.
+        \item Wong sing kakehan omong nanging ora gelem kerja.
+        \item Suasana kerja sing sepi.
+    \end{enumerate}
+
+    \item Basa Jawa ngoko saka ukara ajakan iki: \textit{"Monggo sami njagi lingkungan sekolah"} yaiku .... \\
+    \textbf{Jawab:} .................................................................
+\end{enumerate}
+
+\newpage
+% =========================================================================
+% === BAGIAN II: DRAFT SOAL B (VARIASI) ===
+% =========================================================================
+
+\section*{Paket B: Variasi Kasus Kontekstual}
+\hrule
+
+\subsection*{Matematika (4 Soal)}
+
+% --- STIMULUS 1B ---
+\begin{framed}
+    \textbf{Stimulus 1B: Percobaan Es Krim}
+    
+    Adonan es krim setelah dimasukkan ke *freezer* mencapai suhu \textbf{$14^{\circ}\text{C}$ di bawah nol}. Budi juga menyimpan daging beku yang suhunya \textbf{$4^{\circ}\text{C}$ di bawah nol}.
+\end{framed}
+
+\begin{enumerate}[label=\textbf{B.\arabic*.}]
+    \item Suhu adonan es krim jika ditulis dalam lambang bilangan bulat adalah ....
+    \begin{enumerate}[label=\Alph*.]
+        \item $14^{\circ}\text{C}$ \item $-14^{\circ}\text{C}$ \item $25^{\circ}\text{C}$ \item $-25^{\circ}\text{C}$
+    \end{enumerate}
+
+    \item \textbf{(HOTS - Analisis Perbandingan)} Bandingkan suhu es krim dengan suhu daging beku! Manakah pernyataan yang tepat?
+    \begin{enumerate}[label=\Alph*.]
+        \item Daging beku lebih dingin daripada es krim.
+        \item Es krim lebih dingin daripada daging beku.
+        \item Suhu keduanya sama karena sama-sama beku.
+        \item Daging beku suhunya lebih rendah daripada es krim.
+    \end{enumerate}
+\end{enumerate}
+
+% --- STIMULUS 2B ---
+\begin{framed}
+    \textbf{Stimulus 2B: Lift Gedung Bertingkat}
+    
+    Pak Satpam naik lift dari \textbf{Lantai 4}. Ia turun 6 lantai untuk mengecek area parkir. Setelah itu, ia naik lagi 2 lantai. Lantai dasar adalah Lantai 0.
+\end{framed}
+
+\begin{enumerate}[label=\textbf{B.\arabic*.}]
+    \setcounter{enumi}{2}
+    \item Posisi akhir Pak Satpam sekarang berada di lantai .... \\
+    \textbf{Jawab:} .................................................................
+
+    \item \textbf{(Pilihan Ganda Kompleks)} Pilihlah dua pernyataan yang \textbf{benar} berdasarkan pergerakan lift!
+    \begin{itemize}[label=$\square$]
+        \item Lantai parkir bawah tanah ditandai dengan bilangan negatif.
+        \item Saat turun 6 lantai dari Lantai 4, Pak Satpam sampai di Lantai 2.
+        \item Posisi akhir Pak Satpam adalah Basement 2.
+        \item Pergerakan "turun" dalam matematika dilambangkan dengan penjumlahan (+).
+    \end{itemize}
+\end{enumerate}
+
+\subsection*{Bahasa Jawa (4 Soal)}
+
+% --- STIMULUS 3B ---
+\begin{framed}
+    \textbf{Stimulus 3B: Ayo Hemat Listrik}
+    
+    Wacan iki ngajak supaya patenana lampu yen ora dienggo lan cabut kabel TV utawa kipas angin yen wis rampung, supaya ora boros listrik.
+\end{framed}
+
+\begin{enumerate}[label=\textbf{B.\arabic*.}]
+    \setcounter{enumi}{4}
+    \item Teks "Ayo Hemat Listrik" ing dhuwur kalebu jinis teks \textbf{Persuasi}. (Benar / Salah) \textit{*(Coret yang tidak perlu)}
+
+    \item Ukara endi ing wacan kasebut sing nuduhake ciri utama teks persuasi (ajakan)?
+    \begin{enumerate}[label=\Alph*.]
+        \item Listrik iku energi sing penting banget.
+        \item Tagihan bakal larang lan sumber energi entek.
+        \item Ayo padha ngirit energi wiwit saiki.
+        \item Cabut kabel TV utawa kipas angin.
+    \end{enumerate}
+\end{enumerate}
+
+% --- STIMULUS 4B ---
+\begin{framed}
+    \textbf{Stimulus 4B: Semboyan Pembangunan}
+    
+    Pak Lurah masang spanduk motivasi kanggo warga desa sing lagi kerja bakti mbangun jembatan. Spanduk kuwi unine: \textbf{Jer Basuki Mawa Beya}.
+\end{framed}
+
+\begin{enumerate}[label=\textbf{B.\arabic*.}]
+    \setcounter{enumi}{6}
+    \item Apa tegese sesanti \textit{"Jer Basuki Mawa Beya"}?
+    \begin{enumerate}[label=\Alph*.]
+        \item Kabeh kesuksesan iku butuh ragad (biaya) utawa pengorbanan.
+        \item Yen pengin slamet, kudu gelem mbayar pajeg marang negara.
+        \item Wong sing sugih bakal luwih gampang uripe.
+        \item Nyambut gawe kudu dibayar kontan.
+    \end{enumerate}
+
+    \item Jangkepana paribasan/sesanti ing ngisor iki (babagan semangat gotong royong): \\
+    \textit{"Rawe-rawe rantas, malang-malang ...."}
+    \textbf{Jawab:} .................................................................
+\end{enumerate}
+
+\newpage
+% =========================================================================
+% === KUNCI JAWABAN & PEMBAHASAN ===
+% =========================================================================
+
+\section*{Kunci Jawaban \& Pembahasan}
+
+\subsection*{Paket A (Asli)}
+
+\subsubsection*{Matematika}
+\begin{enumerate}[label=\textbf{A.\arabic*.}]
+    \item \textbf{Jawaban: B (-8)}. "Di bawah nol" $\rightarrow$ negatif.
+    \item \textbf{Jawaban: Salah, Benar}.
+    \begin{itemize}
+        \item Kota A ($-2$) lebih hangat dibanding Kota C ($-8$).
+        \item Kota B ($+15$) paling besar, jadi paling panas.
+    \end{itemize}
+    \item \textbf{Jawaban: Pilihan 1 dan 3}.
+    \begin{itemize}
+        \item $1$: Posisi penyelam 12m di bawah laut $\rightarrow -12$.
+        \item $3$: Ikan badut $-12 + 3 = -9$.
+    \end{itemize}
+    \item \textbf{Jawaban: 12 meter}. Jarak dari $-12$ ke $0$ adalah $|-12| = 12$.
+    \item \textbf{Jawaban: 5}.
+    \begin{itemize}
+        \item $A = -3$, $B = 2$.
+        \item Selisih $B - A = 2 - (-3) = 5$.
+    \end{itemize}
+\end{enumerate}
+
+\subsubsection*{Bahasa Jawa}
+\begin{enumerate}[label=\textbf{A.\arabic*.}]
+    \setcounter{enumi}{5}
+    \item \textbf{Jawaban: C (Persuasi)}. Isine ngajak.
+    \item \textbf{Jawaban: Pilihan 1 lan 2}. Ciri persuasi yaiku ngajak (pilihan 1) lan migunakake tembung panggandheng (ayo/mula saka iku) (pilihan 2).
+    \item \textbf{Jawaban: Benar}. Iku semboyan moral, dudu iklan.
+    \item \textbf{Jawaban: B}. Sregep nyambut gawe tanpa ngarep-arep imbalan.
+    \item \textbf{Jawaban: "Ayo padha njaga lingkungan sekolah"}. (Monggo $\rightarrow$ Ayo/Mangga, Sami $\rightarrow$ Padha, Njagi $\rightarrow$ Njaga).
+\end{enumerate}
+
+\subsection*{Paket B (Variasi)}
+
+\subsubsection*{Matematika}
+\begin{enumerate}[label=\textbf{B.\arabic*.}]
+    \item \textbf{Jawaban: B ($-14^{\circ}\text{C}$)}. "Di bawah nol" berarti negatif.
+    \item \textbf{Jawaban: B}.
+    \begin{itemize}
+        \item Suhu Es krim: $-14^{\circ}\text{C}$.
+        \item Suhu Daging: $-4^{\circ}\text{C}$.
+        \item Dalam bilangan negatif, angka yang lebih besar nilainya justru lebih kecil (lebih dingin). $-14$ lebih kecil dari $-4$. Jadi, es krim lebih dingin.
+    \end{itemize}
+    \item \textbf{Jawaban: 0}.
+    \begin{itemize}
+        \item Posisi Awal: $4$
+        \item Turun 6 lantai: $4 - 6 = -2$ (Basement 2)
+        \item Naik 2 lantai: $-2 + 2 = 0$ (Lantai Dasar)
+    \end{itemize}
+    \item \textbf{Jawaban: Pilihan 1 dan 3}.
+    \begin{itemize}
+        \item $1$: Basement dilambangkan negatif.
+        \item $3$: Posisi akhir adalah Lantai 0. $-2$ adalah Basement 2.
+    \end{itemize}
+\end{enumerate}
+
+\subsubsection*{Bahasa Jawa}
+\begin{enumerate}[label=\textbf{B.\arabic*.}]
+    \setcounter{enumi}{4}
+    \item \textbf{Jawaban: Benar}. Isine ngajak supaya ngirit listrik.
+    \item \textbf{Jawaban: C}. Kalimat "Ayo padha ngirit energi wiwit saiki" merupakan kalimat ajakan (persuasif).
+    \item \textbf{Jawaban: A}. Tegese (makna) "Jer Basuki Mawa Beya" yaiku kabeh kesuksesan mbutuhake biaya utawa usaha/pengorbanan.
+    \item \textbf{Jawaban: Putung}. Paribasan lengkap: "Rawe-rawe rantas, malang-malang putung."
+\end{enumerate}
+
+\end{document}

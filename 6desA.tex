@@ -1,0 +1,206 @@
+% !TEX TS-program = xelatex
+\documentclass[12pt, a4paper]{article}
+\usepackage{geometry}
+\geometry{
+    a4paper,
+    margin=2cm,
+}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\usepackage{framed}
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage{tasks}
+\usepackage{fancyhdr}
+\usepackage{amssymb} % For math symbols like checkmark
+
+% Konfigurasi Bahasa & Font
+\setmainlanguage{indonesian}
+\setromanfont{Times New Roman} % Font standar untuk teks Latin
+\newfontfamily\aksarajawa{Javanese.ttf}[Script=Javanese, Scale=3, WordSpace=1.2] % Font khusus Aksara Jawa
+
+% Konfigurasi Header/Footer (Opsional, tapi baik untuk dokumen ujian)
+\pagestyle{fancy}
+\fancyhead{}
+\fancyfoot{}
+\fancyfoot[L]{Dokumen Soal - Sabtu, 6 Desember 2025}
+\fancyfoot[R]{Author: Teguh Permadi}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Styling untuk Soal Pilihan Ganda Kompleks (Simbol kotak/ceklist)
+\newcommand{\kotak}{\text{$\square$}}
+\newcommand{\cek}{\text{$\boxtimes$}} % Menggunakan times in box sebagai representasi centang
+
+% --- Judul Dokumen ---
+\begin{document}
+\begin{center}
+    \textbf{\Large LATIHAN SOAL HARIAN \& DRILLING} \\
+    \large Sabtu, 6 Desember 2025 \\
+    \hline
+    \textbf{Mata Pelajaran: MATEMATIKA} \\
+    \textit{Topik: Operasi Campuran Bilangan Bulat (KABATAKU)}
+\end{center}
+\vspace{0.5cm}
+
+% --- Bagian Soal ---
+\section*{BAGIAN SOAL}
+\setcounter{enumi}{0} % Reset nomor soal
+
+\begin{enumerate}
+
+    % Soal 1 (PG - Kabataku Dasar) - REVISI
+    \item \textbf{Pilihan Ganda (PG) - Operasi Campuran}
+    \begin{framed}
+        \textbf{Stimulus:} Dalam lomba "Matematika Cepat Tepat", setiap jawaban benar diberi nilai 5, salah diberi nilai $-2$, dan tidak dijawab diberi nilai $-1$. Dari 20 soal yang diberikan, Andi menjawab \textbf{16 soal dengan benar} dan \textbf{4 soal salah}. (Semua soal telah dijawab, tidak ada yang tidak dijawab).
+    \end{framed}
+    Berapakah total nilai yang diperoleh Andi?
+    \begin{tasks}(2)
+        \task 68
+        \task 70
+        \task 72
+        \task 74
+    \end{tasks}
+
+    % Soal 2 (Benar/Salah - Penerapan Sifat Operasi)
+    \item \textbf{Benar atau Salah (B/S) - Urutan Pengerjaan}
+    \begin{framed}
+        \textbf{Stimulus:} Bu Rina adalah seorang pedagang buah. Ia memiliki 12 kotak apel, setiap kotak berisi 15 buah apel. Sebanyak 18 apel busuk dan dibuang. Sisa apel yang ada kemudian dibagikan kepada 3 orang anaknya sama banyak.
+    \end{framed}
+    Perhatikan pernyataan-pernyataan berikut terkait langkah perhitungan sisa apel per anak.
+    \begin{tasks}(1)
+        \task \textbf{Pernyataan A:} Bentuk operasi hitung yang benar adalah $12 \times 15 - 18 : 3$. \hfill $\square$ Benar / $\square$ Salah
+        \task \textbf{Pernyataan B:} Jika dihitung dengan urutan KABATAKU, total apel yang diterima oleh masing-masing anak adalah 54 buah. \hfill $\square$ Benar / $\square$ Salah
+    \end{tasks}
+
+    % Soal 3 (PG - Bilangan Bulat Negatif dalam Konteks)
+    \item \textbf{Pilihan Ganda (PG) - Konteks Bilangan Negatif}
+    \begin{framed}
+        \textbf{Stimulus:} Di sebuah freezer, suhu mula-mula adalah $15^{\circ}\mathrm{C}$. Setelah mesin dinyalakan, suhu turun $4^{\circ}\mathrm{C}$ setiap 5 menit. Jika freezer menyala selama 30 menit, suhu kemudian dinaikkan kembali $3^{\circ}\mathrm{C}$ karena ada pemadaman listrik.
+    \end{framed}
+    Berapakah suhu akhir freezer tersebut?
+    \begin{tasks}(2)
+        \task $-9^{\circ}\mathrm{C}$
+        \task $-6^{\circ}\mathrm{C}$
+        \task $0^{\circ}\mathrm{C}$
+        \task $3^{\circ}\mathrm{C}$
+    \end{tasks}
+
+    % Soal 4 (PGK - Kabataku dan Pengecoh)
+    \item \textbf{Pilihan Ganda Kompleks (PGK) - Mencentang Dua Jawaban Benar}
+    \begin{framed}
+        \textbf{Stimulus:} Perhatikan operasi hitung bilangan bulat berikut: \\
+        \centerline{$\mathbf{-150 : 5 + 10 \times ( -12 )}$}
+    \end{framed}
+    Pilih \textbf{dua} pernyataan di bawah ini yang menunjukkan langkah perhitungan yang benar dan hasil akhirnya! (Centang $\boxtimes$ dua kotak)
+    \begin{tasks}(1)
+        \task $\square$ Langkah pertama adalah menghitung perkalian $10 \times (-12) = -120$.
+        \task $\square$ Hasil akhir dari operasi hitung tersebut adalah $-150$.
+        \task $\square$ Langkah pertama yang salah adalah menghitung penjumlahan $-150 : 5 + 10$.
+        \task $\square$ Hasil akhir dari operasi hitung tersebut adalah $-30$.
+        \task $\square$ Langkah yang benar setelah pembagian dan perkalian adalah menjumlahkan $-30 + (-120)$.
+    \end{tasks}
+    (Jawaban benar terdiri dari 2 centang)
+
+    % Soal 5 (PG - Soal Cerita HOTS)
+    \item \textbf{Pilihan Ganda (PG) - Soal Cerita Kompleks}
+    \begin{framed}
+        \textbf{Stimulus:} Sebuah kapal selam berada pada kedalaman 20 meter di bawah permukaan laut (ditulis $-20$). Kapal tersebut kemudian turun lagi $30$ meter dan bergerak maju sejauh $150$ meter. Untuk menghindari karang, kapal itu naik $18$ meter. Setelah beberapa waktu, kapal kembali ke permukaan laut dengan kecepatan naik 2 meter per detik.
+    \end{framed}
+    Berapa detik waktu yang dibutuhkan kapal dari posisi terakhir (sebelum kembali ke permukaan) hingga mencapai permukaan laut? (Abaikan pergerakan maju 150 meter).
+    \begin{tasks}(2)
+        \task 16 detik
+        \task 17 detik
+        \task 20 detik
+        \task 22 detik
+    \end{tasks}
+
+\end{enumerate}
+
+\newpage
+
+% --- Bagian Kunci & Pembahasan ---
+\section*{KUNCI JAWABAN \& PEMBAHASAN}
+\setcounter{enumi}{0} % Reset nomor soal
+
+\begin{enumerate}
+
+    \item \textbf{Kunci Jawaban: C} (72)
+    \begin{itemize}
+        \item \textbf{Analisis Soal (Stimulus):}
+        \begin{tasks}(1)
+            \task Soal Benar (C): 16 soal, Nilai: $16 \times 5 = 80$
+            \task Soal Salah (W): 4 soal, Nilai: $4 \times (-2) = -8$
+            \task Soal Tidak Dijawab (N): $20 - (16 + 4) = 0$ soal, Nilai: $0 \times (-1) = 0$
+        \end{tasks}
+        \item \textbf{Langkah Pengerjaan (Operasi Campuran):}
+        $$\text{Nilai Total} = (\text{Nilai Benar}) + (\text{Nilai Salah}) + (\text{Nilai Tidak Dijawab})$$
+        $$\text{Nilai Total} = 80 + (-8) + 0$$
+        $$\text{Nilai Total} = 80 - 8 = \mathbf{72}$$
+        \item \textbf{Kesimpulan:} Sesuai aturan KABATAKU, perkalian didahulukan, kemudian hasilnya dijumlahkan secara aljabar. Total nilai yang diperoleh Andi adalah 72.
+    \end{itemize}
+
+    \item \textbf{Kunci Jawaban:} Pernyataan A: $\square$ Salah, Pernyataan B: $\square$ Salah
+    \begin{itemize}
+        \item \textbf{Analisis Pengerjaan (KABATAKU):}
+        \begin{tasks}(1)
+            \task \textbf{Apel Total:} $12 \times 15 = 180$ buah
+            \task \textbf{Sisa Apel:} $180 - 18 = 162$ buah
+            \task \textbf{Apel per Anak:} $162 : 3 = 54$ buah
+        \end{tasks}
+        \item \textbf{Pernyataan A (Salah):} Bentuk operasi yang benar sesuai alur cerita adalah $(\mathbf{12 \times 15 - 18}) \mathbf{: 3}$. Tanpa tanda kurung, operasi pembagian $18:3$ akan dikerjakan lebih dahulu, yang tidak sesuai dengan konteks cerita (apel yang busuk harus dikurangi dari total sebelum dibagi).
+        \item \textbf{Pernyataan B (Salah):} Walaupun hasil akhir yang benar adalah 54, pernyataan ini merujuk pada operasi hitung di Pernyataan A ($12 \times 15 - 18 : 3$) yang menghasilkan $180 - 6 = 174$. Karena pernyataan B mengacu pada operasi yang salah, maka pernyataan B juga menjadi Salah.
+    \end{itemize}
+
+    \item \textbf{Kunci Jawaban: B} ($-6^{\circ}\mathrm{C}$)
+    \begin{itemize}
+        \item \textbf{Analisis Pengerjaan (Konteks Bilangan Bulat):}
+        \begin{tasks}(1)
+            \task Suhu Mula-mula: $15^{\circ}\mathrm{C}$
+            \task Penurunan Suhu Total: \\
+            Lama menyala: $30$ menit. Penurunan per 5 menit: $4^{\circ}\mathrm{C}$. \\
+            Banyak penurunan: $30 \text{ menit} : 5 \text{ menit} = 6 \text{ kali turun}$. \\
+            Total penurunan: $6 \times 4^{\circ}\mathrm{C} = 24^{\circ}\mathrm{C}$
+            \task Suhu Setelah Menyala: $15^{\circ}\mathrm{C} - 24^{\circ}\mathrm{C} = -9^{\circ}\mathrm{C}$
+            \task Suhu Akhir (Dinaikkan): $-9^{\circ}\mathrm{C} + 3^{\circ}\mathrm{C} = \mathbf{-6^{\circ}\mathrm{C}}$
+        \end{tasks}
+        \item \textbf{Kesimpulan:} Suhu akhir freezer adalah $-6^{\circ}\mathrm{C}$, yang berarti 6 derajat Celsius di bawah nol.
+    \end{itemize}
+
+    \item \textbf{Kunci Jawaban: $\boxtimes$ Langkah pertama adalah menghitung perkalian $10 \times (-12) = -120$ \quad DAN \quad $\boxtimes$ Langkah yang benar setelah pembagian dan perkalian adalah menjumlahkan $-30 + (-120)$}
+    \begin{itemize}
+        \item \textbf{Analisis Pengerjaan (PGK):}
+        $$\mathbf{-150 : 5 + 10 \times ( -12 )}$$
+        \item \textbf{Langkah 1 (KABATAKU):} Selesaikan Pembagian dan Perkalian terlebih dahulu dari kiri ke kanan.
+        \begin{tasks}(2)
+            \task $-150 : 5 = -30$
+            \task $10 \times (-12) = -120$
+        \end{tasks}
+        \item \textbf{Langkah 2:} Selesaikan Penjumlahan.
+        $$-30 + (-120) = -30 - 120 = \mathbf{-150}$$
+        \item \textbf{Evaluasi Opsi Benar:}
+        \begin{tasks}(1)
+            \task Menghitung $10 \times (-12) = -120$ (Benar)
+            \task Menjumlahkan $-30 + (-120)$ (Benar)
+        \end{tasks}
+    \end{itemize}
+
+    \item \textbf{Kunci Jawaban: A} (16 detik)
+    \begin{itemize}
+        \item \textbf{Analisis Pengerjaan (Soal Cerita Kompleks):}
+        \begin{tasks}(1)
+            \task Posisi Mula-mula (Kedalaman): $-20$ meter
+            \task Turun lagi: $-30$ meter
+            \task Kedalaman Setelah Turun: $-20 + (-30) = -50$ meter
+            \task Naik untuk Menghindari Karang: $+18$ meter
+            \task \textbf{Posisi Terakhir:} $-50 + 18 = \mathbf{-32}$ meter (atau 32 meter di bawah permukaan laut)
+            \task \textbf{Jarak ke Permukaan:} Kapal perlu naik 32 meter
+            \task \textbf{Waktu yang Dibutuhkan:} Jarak / Kecepatan Naik \\
+            Waktu $= 32 \text{ meter} : 2 \text{ meter/detik} = \mathbf{16}$ detik
+        \end{tasks}
+        \item \textbf{Kesimpulan:} Waktu yang dibutuhkan adalah 16 detik. Informasi "bergerak maju 150 meter" adalah pengecoh karena tidak memengaruhi kedalaman.
+    \end{itemize}
+
+\end{enumerate}
+
+\end{document}
